@@ -26,6 +26,8 @@ class SearchContents(Resource):
         response.headers.add("Access-Control-Allow-Origin", "*")
         
         return response
+print("My first GIT commit. Hurray!!")
+print("My first GIT commit. Hurray!!")
 
 if __name__ == '__main__':
     app.run(debug=True, host='0.0.0.0', port=8080)
